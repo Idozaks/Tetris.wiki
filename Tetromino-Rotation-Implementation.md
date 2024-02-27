@@ -1,6 +1,7 @@
 ## 1. Overview
 
 **Purpose**: Briefly explain the role of rotation matrices in the Tetris game (enabling players to rotate Tetromino shapes).
+
 **Concept**: Provide a concise summary of how rotation matrices work in a mathematical context. You can link to external resources for a deeper mathematical explanation, but the focus here should be on how you applied them in code.
 
 ##  2. Code Implementation
