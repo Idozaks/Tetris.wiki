@@ -1,4 +1,4 @@
-[Collision-Detection-in-Tetris](https://github.com/Idozaks/Tetris/wiki/Collision-Detection-in-Tetris)
+[Home](https://github.com/Idozaks/Tetris/wiki)
 
 [Gravity-Implementation-for-Line-Clearing](https://github.com/Idozaks/Tetris/wiki/Gravity-Implementation-for-Line-Clearing)
 
