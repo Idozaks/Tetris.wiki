@@ -1,7 +1,6 @@
-https://github.com/Idozaks/Tetris/wiki
+[Collision-Detection-in-Tetris](https://github.com/Idozaks/Tetris/wiki/Collision-Detection-in-Tetris)
 
-https://github.com/Idozaks/Tetris/wiki/Gravity-Implementation-for-Line-Clearing
+[Gravity-Implementation-for-Line-Clearing](https://github.com/Idozaks/Tetris/wiki/Gravity-Implementation-for-Line-Clearing)
 
-https://github.com/Idozaks/Tetris/wiki/Tetromino-Rotation-Implementation
-
-https://github.com/Idozaks/Tetris/wiki/Collision-Detection-in-Tetris
+[Tetromino-Rotation-Implementation](https://github.com/Idozaks/Tetris/wiki/Tetromino-Rotation-Implementation)
+[Collision-Detection-in-Tetris](https://github.com/Idozaks/Tetris/wiki/Collision-Detection-in-Tetris)
