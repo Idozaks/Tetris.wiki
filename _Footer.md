@@ -1,4 +1,4 @@
-[Home](https://github.com/Idozaks/Tetris/wiki)
+[Home](https://github.com/Idozaks/Tetris/wiki#welcome-to-the-tetris-wiki)
 
 [Gravity-Implementation-for-Line-Clearing](https://github.com/Idozaks/Tetris/wiki/Gravity-Implementation-for-Line-Clearing)
 
